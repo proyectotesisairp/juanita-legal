@@ -1,0 +1,61 @@
+TÉRMINOS DE SERVICIO DE JUANITA
+Última actualización · 28 de noviembre de 2026
+
+1. OPERADOR Y ALCANCE
+
+Juanita es un piloto de atención automatizada desarrollado en Chile para
+una tesis. Utiliza el caso simulado de la Sanguchería de la Señora Juanita
+y atiende mensajes directos enviados a su cuenta de prueba en TikTok.
+El operador de la aplicación es Alfredo Roman.
+Puede contactarlo en proyectotesisairp@gmail.com.
+
+2. PARTICIPACIÓN Y ATENCIÓN
+
+La participación es gratuita y voluntaria. El equipo coordina las pruebas
+con las personas participantes y les informa cómo se utilizan sus datos
+antes de incorporarlas al piloto. Usted puede dejar de participar en
+cualquier momento y solicitar la eliminación de sus datos conforme a la
+Política de Privacidad de Juanita.
+
+El canal responde consultas sobre la carta, precios, horarios y opciones
+de atención. Algunas respuestas se generan automáticamente y pueden
+contener errores. Para pedir que una persona revise su consulta, escriba
+«Quiero hablar con una persona» en el chat o use el correo de contacto.
+
+3. PEDIDOS Y RESERVAS DE PRUEBA
+
+La carta, los precios, los pedidos, las reservas y sus confirmaciones
+forman parte de una simulación. Toda confirmación se refiere únicamente
+al ejercicio de prueba. Si ensaya un pedido o una reserva, use un nombre
+y datos ficticios. Mantenga en privado sus datos de pago, contraseñas,
+códigos de verificación y documentos de identidad.
+
+4. REGLAS DE USO
+
+Use el canal para consultas y escenarios acordados en el piloto. Respete
+a las personas que atienden y los derechos de terceros. Se prohíbe usar
+el chat para suplantar identidades, enviar mensajes abusivos o masivos,
+difundir archivos dañinos o intentar acceder a cuentas o datos ajenos.
+El operador podrá suspender la atención de una conversación para atender
+un incidente de seguridad o un incumplimiento de estas reglas.
+
+5. DISPONIBILIDAD Y PLATAFORMA
+
+Juanita es una integración independiente que usa la API de mensajería de
+TikTok. El uso de la plataforma se rige por las condiciones de TikTok.
+La atención depende de la disponibilidad de la plataforma y del equipo
+del proyecto. El piloto puede pausarse por mantenimiento o finalizar
+cuando concluya la evaluación. Para consultas durante una pausa, use el
+correo de contacto indicado en este documento.
+
+6. PRIVACIDAD, CAMBIOS Y CONSULTAS
+
+La Política de Privacidad de Juanita, publicada junto a estos términos,
+explica qué datos se usan, cuánto tiempo se conservan y cómo ejercer
+sus derechos. Si cambian las condiciones del piloto, la versión vigente
+se publicará en el mismo lugar con su fecha de actualización.
+
+Estos términos se rigen por la normativa chilena. Usted conserva los
+derechos y las vías de reclamación que establece la ley. Para preguntas
+sobre el piloto o para comunicar un problema, escriba a
+proyectotesisairp@gmail.com.

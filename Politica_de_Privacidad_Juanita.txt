@@ -1,0 +1,96 @@
+POLÍTICA DE PRIVACIDAD DE JUANITA
+Última actualización · 28 de noviembre de 2026
+
+1. QUIÉN ES RESPONSABLE DE SUS DATOS
+
+[NOMBRE O RAZÓN SOCIAL DEL RESPONSABLE] opera Juanita en Chile y decide
+cómo se tratan los datos del piloto. Para consultas de privacidad y
+solicitudes sobre sus datos, escriba a [CORREO DE CONTACTO].
+
+Esta política cubre los mensajes que Juanita gestiona desde la cuenta de
+prueba de la Sanguchería de la Señora Juanita, un caso simulado de tesis.
+
+2. QUÉ INFORMACIÓN RECIBIMOS
+
+Cuando participa en el piloto, la integración recibe a través de la API
+de TikTok los datos que la plataforma facilita para atender el chat.
+
+- Identificador de la cuenta de TikTok, nombre visible, nombre de usuario
+  e imagen de perfil, cuando TikTok proporciona esos campos.
+- Mensajes, respuestas y archivos compatibles, si los envía, así como
+  identificadores de mensajes y conversaciones, fecha, hora y estado de
+  entrega cuando está disponible.
+- Registros técnicos de recepción, envío y errores necesarios para operar
+  y diagnosticar el canal. Si nos contacta por correo, recibimos también
+  su dirección y el contenido de la solicitud.
+
+Para probar pedidos y reservas, use datos ficticios. Mantenga en privado
+su RUT, dirección personal, datos bancarios, contraseñas, códigos de
+verificación e información de salud. Si envía alguno de esos datos por
+error, puede pedir que se elimine usando el correo de contacto.
+
+3. PARA QUÉ USAMOS SUS DATOS
+
+Los datos se utilizan para recibir y responder consultas, mantener el
+contexto de la conversación, derivar la atención a una persona cuando
+corresponda, verificar el funcionamiento del piloto, investigar fallas y
+gestionar solicitudes sobre sus datos. En la tesis se emplean ejemplos
+ficticios y resultados que no identifican a las personas participantes.
+
+Antes de incorporar sus mensajes al piloto, el equipo solicita su
+consentimiento expreso por escrito para el tratamiento descrito en esta
+política, salvo que una ley autorice o exija el tratamiento. Puede
+retirar su autorización por escrito en cualquier momento. El retiro
+surte efecto hacia el futuro.
+
+4. CÓMO SE PROCESAN LOS MENSAJES Y QUIÉN ACCEDE A ELLOS
+
+TikTok recibe el mensaje y lo entrega a la aplicación mediante su API.
+Cloudflare Tunnel encamina y protege esa comunicación. Para prestar el
+servicio, Cloudflare puede procesar el tráfico y sus datos técnicos en
+su red. TikTok y Cloudflare pueden tratar información fuera de Chile.
+
+La bandeja de Chatwoot, la automatización de n8n y los registros del
+servicio del proyecto se alojan en el equipo del piloto en Chile. Cuando
+una consulta requiere un modelo de lenguaje, este se ejecuta en el equipo
+para generar la respuesta, sin utilizar los mensajes para entrenarlo.
+El acceso a conversaciones y registros se limita al equipo autorizado
+para atender, mantener o evaluar el canal. Se podrá entregar información
+a una autoridad competente cuando exista una obligación legal.
+
+TikTok aplica su propia política de privacidad a los datos que gestiona
+en su plataforma. Puede consultarla en los ajustes de la aplicación.
+Política de privacidad de Cloudflare
+https://www.cloudflare.com/privacypolicy/
+
+5. CONSERVACIÓN Y SEGURIDAD
+
+Los mensajes, archivos y registros relacionados que Juanita controla se
+conservan durante un máximo de [NÚMERO DE DÍAS DE CONSERVACIÓN] días
+corridos desde la última interacción del piloto o hasta su cierre,
+si este ocurre antes. Al vencer el plazo se eliminan o se anonimizan de
+forma irreversible, salvo cuando la ley requiera conservar información.
+El mismo criterio se aplica a las copias bajo control del proyecto. La
+comunicación pública usa HTTPS y el acceso a la bandeja y a los registros
+está restringido al equipo autorizado.
+
+6. SUS DERECHOS Y CÓMO SOLICITAR LA ELIMINACIÓN
+
+De acuerdo con la Ley N.º 19.628 y las demás normas chilenas aplicables,
+puede consultar qué datos se conservan sobre usted, su origen, quiénes
+los reciben y con qué fin se usan. También puede solicitar que se
+corrijan, se eliminen o se bloqueen, según corresponda.
+
+Envíe un correo a proyectotesisairp@gmail.com con el asunto «Datos personales
+Juanita». Indique su @usuario de TikTok, la fecha aproximada del chat y
+qué solicita. Podemos confirmar su identidad a través del mismo chat.
+El equipo le comunicará el resultado dentro del plazo legal aplicable.
+La solicitud cubre las copias de Juanita. Para gestionar los datos en
+la plataforma, puede usar también las opciones de privacidad de TikTok.
+
+7. CAMBIOS A ESTA POLÍTICA
+
+La versión vigente se publicará en la misma dirección y mostrará su
+fecha de actualización. Si cambia la finalidad para la que usamos sus
+datos, se le informará y se solicitará una nueva autorización cuando
+corresponda.
